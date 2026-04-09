@@ -1,0 +1,31 @@
+.container{
+    display:grid;
+    grid-template-rows: repeat(11,70px);
+    grid-template-columns: 350px;}
+
+.item{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid white;
+    background-color: black;
+    color:orange;
+    overflow: hidden;
+}
+
+.item:nth-child(1){
+    grid-row: 1/2;
+}
+
+.item:nth-child(2){
+    grid-row: 2/9;
+}
+
+.item:nth-child(3){
+    grid-row: 9/10;
+    justify-content: flex-start;   
+}
+
+.item:nth-child(4){
+    grid-row: 10/11;
+}
