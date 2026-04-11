@@ -1,16 +1,17 @@
 .container{
     display:grid;
-    grid-template-rows: repeat(11,70px);
+    grid-template-rows: repeat(11,65px);
     grid-template-columns: 350px;}
 
 .item{
     display: flex;
     align-items: center;
-    justify-content: center;
-    border: 1px solid white;
+    /*justify-content: center;*/
     background-color: black;
-    color:orange;
+    color:white;
     overflow: hidden;
+    gap: 10px;
+    padding: 0 10px;
 }
 
 .item:nth-child(1){
@@ -28,4 +29,55 @@
 
 .item:nth-child(4){
     grid-row: 10/11;
+}
+
+.heart-icon {
+    color: rgb(255, 0, 0);
+}
+
+.white-icon{
+    color: rgb(250, 250, 250);
+}
+
+.profile-img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+li{
+    font-size:10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.more-icon{
+    margin-left:auto;
+}
+
+.main-content{
+    display:flex;
+    justify-content: center;
+    padding:0;
+    width: 100%;
+}
+
+.when{
+    color: #a8a8a8;
+}
+
+.plus{
+    align-content: flex-start;
+    justify-content:flex-start;
+}
+
+.user-name{
+    color: #a8a8a8;
+}
+
+.user-id{
+    font-size:11px;
+    font-weight: bold;
 }

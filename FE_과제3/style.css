@@ -48,3 +48,7 @@ ul, li{
     grid-row: 4/5;
     grid-column:2/4;
 }
+
+.when{
+    color: #a8a8a8;
+}
