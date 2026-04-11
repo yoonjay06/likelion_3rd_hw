@@ -1,6 +1,6 @@
 .container{
     display:grid;
-    grid-template-rows: 65px auto 50px auto 10px;
+    grid-template-rows: 65px auto 45px auto 10px;
     grid-template-columns: 350px;}
 
 .item{
@@ -98,4 +98,8 @@ li{
 .user-id{
     font-size:11px;
     font-weight: bold;
+}
+
+.tag{
+    color:rgb(30,115,190)
 }
