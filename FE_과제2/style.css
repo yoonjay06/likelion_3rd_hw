@@ -1,12 +1,11 @@
 .container{
     display:grid;
-    grid-template-rows: repeat(11,65px);
+    grid-template-rows: 65px auto 50px auto 10px;
     grid-template-columns: 350px;}
 
 .item{
     display: flex;
     align-items: center;
-    /*justify-content: center;*/
     background-color: black;
     color:white;
     overflow: hidden;
@@ -19,16 +18,21 @@
 }
 
 .item:nth-child(2){
-    grid-row: 2/9;
+    grid-row: 2/3;
 }
 
 .item:nth-child(3){
-    grid-row: 9/10;
-    justify-content: flex-start;   
+    grid-row: 3/4;  
+    justify-content: center;
 }
 
 .item:nth-child(4){
-    grid-row: 10/11;
+    grid-row: 4/5;
+}
+
+.item:nth-child(5){
+    grid-row: 5/6;  
+    justify-content: center;
 }
 
 .heart-icon {
@@ -44,6 +48,20 @@
     height: 40px;
     border-radius: 50%;
     object-fit: cover;
+}
+
+.profile-imge{
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.like-section{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0px;
 }
 
 li{
