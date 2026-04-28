@@ -126,47 +126,76 @@ ul, li{
 
 .area3{
     display: grid;
-    grid-template-columns: 170px 1fr 1fr;
-}
-
-.area3 .study{
-    flex-direction: column;
-}
-
-.area3{
-    align-items: start;
+    grid-template-columns: 210px 1fr;
+    column-gap: 24px;
+    align-items: center;
+    padding: 14px;
+    box-sizing: border-box;
+    overflow: visible;
 }
 
 .area3 table{
-    width: 150px;
+    width: 200px;
     border-collapse: collapse;
     table-layout: fixed;
-    color: orange;
     font-size: 9px;
-    background-color: black;
-    align-self: center;
+    color: orange;
     justify-self: start;
 }
 
 .area3 th,
 .area3 td{
     border: 1px solid white;
-    padding: 10px 8px;
+    padding: 6px;
+    line-height: 1.25;
     vertical-align: middle;
-    line-height: 1.35;
     word-break: keep-all;
 }
 
 .area3 th{
     text-align: center;
-    font-weight: bold;
 }
 
 .area3 td:first-child{
+    width: 75px;
     text-align: center;
-    font-weight: 600;
+    font-weight: bold;
 }
 
 .area3 td:last-child{
+    width: 130px;
     text-align: left;
+}
+
+.study-wrap{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    max-width: 230px;
+    justify-self: start;
+}
+
+.study h5{
+    margin: 0 0 6px 0;
+    font-size: 13px;
+    color: orange;
+}
+
+.study ul{
+    margin: 0;
+    padding-left: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.study li{
+    font-size: 7px;
+    line-height: 1.25;
+    margin-bottom: 3px;
+    color: orange;
+    word-break: keep-all;
+    overflow-wrap: break-word;
 }
